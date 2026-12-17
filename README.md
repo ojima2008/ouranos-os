@@ -6,7 +6,7 @@ Ouranos OS is the control plane for a world where software agents work alongside
 
 ## The problem
 
-Billions of AI agents will be deployed without identity, audit trails, or security. This is a **$1T problem**: enterprises cannot safely delegate meaningful work when they cannot prove who acted, what happened, or where a human was in control.
+Billions of AI agents will be deployed without identity, audit trails, or security. This is a **$10B problem**: enterprises cannot safely delegate meaningful work when they cannot prove who acted, what happened, or where a human was in control.
 
 ## The solution
 
