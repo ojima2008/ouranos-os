@@ -110,7 +110,8 @@ Dashboard credential setup, live research, and live email are for local prototyp
 
 ## Founder
 
-**Emmanuel Samuel Ojima** — building the foundation for the next industrial revolution.
+**Emmanuel Samuel Ojima ** — building the foundation for the next industrial revolution.
+## also known as NG-ELON 
 
 ## License
 
